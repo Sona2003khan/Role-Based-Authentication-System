@@ -1,0 +1,10 @@
+body {
+    background-color: hsl(0, 0%, 96%);
+  }
+
+.custom-container {
+    width: 80% !important; 
+    margin: auto;
+    margin-top: 2%;
+  }
+  
